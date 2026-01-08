@@ -1,0 +1,7 @@
+{
+  "name": "StudySnap Quizzer",
+  "description": "An interactive, AI-powered educational quiz app that generates gamified quizzes from textbook images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
